@@ -12,7 +12,7 @@
     "client_poll_seconds": 60,
     "banner": "This page\u2019s timer only re-fetches the last published snapshot. It does not stream live training from AWS/Linode."
   },
-  "last_updated_pt": "2026-12-09 14:33:32 PST (America/Los_Angeles)",
+  "last_updated_pt": "2026-12-09 14:38:59 PST (America/Los_Angeles)",
   "source_repo": "tsrnc2/multi-cloud-train",
   "status_repo": "tsrnc2/fnr-status",
   "one_lane": {
@@ -24,15 +24,15 @@
     "runtime_flag": "lanes/lineage-hub/ONE_LANE_POLICY.json"
   },
   "hub": {
-    "recommended_sha256": "01db46731f0338a561613bad9eb88fd7143354494057621579ed568d3be470b1",
-    "recommended_sha256_short": "01db46731f03\u2026",
-    "last_publish_run_id": "v14_full_lrp_skills_roles_cont_20261209-211347",
-    "last_publish_pt": "2026-12-09 14:30:32 PST",
+    "recommended_sha256": "c83e01f76a7f1448d7517d3aa12224b4c33239ec866f727e93218dd2816d9b72",
+    "recommended_sha256_short": "c83e01f76a7f\u2026",
+    "last_publish_run_id": "daytona-lineage-t98u-g215",
+    "last_publish_pt": "2026-12-09 14:35:35 PST",
     "w_old": 0.65,
     "w_new": 0.35,
-    "observed_at_pt": "2026-12-09 14:30:32 PST",
-    "observation_age_seconds": 179,
-    "observation_age_human": "2m",
+    "observed_at_pt": "2026-12-09 14:35:35 PST",
+    "observation_age_seconds": 203,
+    "observation_age_human": "3m",
     "label": "EXPERIMENTAL / not FNR-000"
   },
   "latest_letter_metrics": {
@@ -50,8 +50,8 @@
     "label": "EXPERIMENTAL / not FNR-000",
     "producer_reported": true,
     "observed_at_pt": "2026-12-09 14:31:46 PST",
-    "observation_age_seconds": 106,
-    "observation_age_human": "1m",
+    "observation_age_seconds": 433,
+    "observation_age_human": "7m",
     "artifact_dir": "v15_lineage_warm_x119"
   },
   "validation_accuracy": {
@@ -60,7 +60,7 @@
     "val_acc_pct": "52.41%",
     "producer_reported": true,
     "observed_at_pt": "2026-12-09 14:31:46 PST",
-    "observation_age_human": "1m",
+    "observation_age_human": "7m",
     "note": "From train_metrics final_val_acc on published letter artifacts"
   },
   "recent_letters": [
@@ -79,8 +79,8 @@
       "label": "EXPERIMENTAL / not FNR-000",
       "producer_reported": true,
       "observed_at_pt": "2026-12-09 14:31:46 PST",
-      "observation_age_seconds": 106,
-      "observation_age_human": "1m",
+      "observation_age_seconds": 433,
+      "observation_age_human": "7m",
       "artifact_dir": "v15_lineage_warm_x119"
     }
   ],
@@ -102,7 +102,7 @@
       "monitor": "armed",
       "source": "t90u_continue_until_credits",
       "observed_at_pt": "2026-10-28 20:00 PDT",
-      "observation_age_seconds": 3609212,
+      "observation_age_seconds": 3609539,
       "observation_age_human": "41d 18h",
       "label": "EXPERIMENTAL / not FNR-000"
     },
@@ -172,8 +172,8 @@
       "instance_id": "i-055f0759ef9f4c2e6",
       "label": "EXPERIMENTAL-not-FNR-000",
       "observed_at_pt": "2026-12-09 14:31:50 PST",
-      "observation_age_seconds": 102,
-      "observation_age_human": "1m",
+      "observation_age_seconds": 429,
+      "observation_age_human": "7m",
       "note": "Completed fold receipt \u2014 not the live AWS letter unless current.state says running"
     },
     "stale_probe_suppressed": "Ignored stale probe letter X16 (probe @ 2026-10-28 16:25 PDT); current letter is X21",
@@ -192,32 +192,32 @@
     "observed_at_pt": "2026-10-28 20:00 PDT",
     "note": "Point-in-time from last REGISTRY / Continue tip; published snapshot \u2260 sole live host health proof",
     "label": "EXPERIMENTAL / not FNR-000",
-    "observation_age_seconds": 3609212,
+    "observation_age_seconds": 3609539,
     "observation_age_human": "41d 18h"
   },
   "observation_ages": {
-    "snapshot_built_at_pt": "2026-12-09 14:33:32 PST (America/Los_Angeles)",
+    "snapshot_built_at_pt": "2026-12-09 14:38:59 PST (America/Los_Angeles)",
     "hub_publish": {
-      "observed_at_pt": "2026-12-09 14:30:32 PST",
-      "age_human": "2m",
-      "age_seconds": 179
+      "observed_at_pt": "2026-12-09 14:35:35 PST",
+      "age_human": "3m",
+      "age_seconds": 203
     },
     "latest_letter_metrics": {
       "letter": "X119",
       "observed_at_pt": "2026-12-09 14:31:46 PST",
-      "age_human": "1m",
-      "age_seconds": 106
+      "age_human": "7m",
+      "age_seconds": 433
     },
     "aws_current": {
       "letter": "X21",
       "observed_at_pt": "2026-10-28 20:00 PDT",
       "age_human": "41d 18h",
-      "age_seconds": 3609212
+      "age_seconds": 3609539
     },
     "linode": {
       "observed_at_pt": "2026-10-28 20:00 PDT",
       "age_human": "41d 18h",
-      "age_seconds": 3609212
+      "age_seconds": 3609539
     },
     "note": "Ages are relative to snapshot_built_at_pt. Page auto-refresh only re-fetches this published JSON; it does not probe EC2/Linode live."
   },
@@ -339,20 +339,6 @@
       "T4": 0.4
     },
     "trend": [
-      {
-        "t": "2026-11-10T11:20:55.421345",
-        "run_id": "v14_full_lrp_skills_roles_cont_20261103-071649",
-        "hub_sha": "32ce65b8b504\u2026",
-        "composite": 72.14,
-        "tiers": {
-          "T1": 60,
-          "T2": 60,
-          "T3": 106,
-          "T4": 132,
-          "T5": 48
-        },
-        "fa": 0
-      },
       {
         "t": "2026-11-10T11:26:57.372841",
         "run_id": "v14_full_lrp_skills_roles_cont_20261103-075426",
@@ -756,6 +742,20 @@
           "T3": 108,
           "T4": 134,
           "T5": 49
+        },
+        "fa": 0
+      },
+      {
+        "t": "2026-12-09T14:36:54.236945",
+        "run_id": "daytona-lineage-t98u-g215",
+        "hub_sha": "c83e01f76a7f\u2026",
+        "composite": 73.66,
+        "tiers": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 107,
+          "T4": 136,
+          "T5": 50
         },
         "fa": 0
       }
@@ -11641,6 +11641,74 @@
         },
         "fa": 0,
         "hub_sha": "01db46731f03"
+      },
+      {
+        "domains": {
+          "logic.propositional": {
+            "solved": 64,
+            "n": 64,
+            "by_level": {
+              "easy": 16,
+              "medium": 16,
+              "hard": 16,
+              "very_hard": 16
+            }
+          },
+          "logic.first_order": {
+            "solved": 0,
+            "n": 64,
+            "by_level": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0,
+              "very_hard": 0
+            }
+          },
+          "math.arithmetic": {
+            "solved": 4,
+            "n": 48,
+            "by_level": {
+              "easy": 0,
+              "medium": 1,
+              "hard": 2,
+              "very_hard": 1
+            }
+          },
+          "math.induction": {
+            "solved": 17,
+            "n": 49,
+            "by_level": {
+              "easy": 6,
+              "medium": 11,
+              "hard": 0,
+              "very_hard": 0
+            }
+          },
+          "cs.lists": {
+            "solved": 4,
+            "n": 64,
+            "by_level": {
+              "easy": 4,
+              "medium": 0,
+              "hard": 0,
+              "very_hard": 0
+            }
+          }
+        },
+        "domain_mean": 29.85,
+        "t": "2026-12-09T14:35:34.158215-08:00",
+        "run_id": "daytona-lineage-t98u-g215",
+        "decision": "FOLDED",
+        "composite": 73.66,
+        "solved": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 107,
+          "T4": 136,
+          "T5": 50
+        },
+        "fa": 0,
+        "hub_sha": "c83e01f76a7f"
       }
     ]
   },
@@ -22124,6 +22192,29 @@
           "T5": 49
         },
         "useful_pct": 100.0
+      },
+      {
+        "provider": "daytona",
+        "run_id": "daytona-lineage-t98u-g215",
+        "t": "2026-12-09T14:35:34.158215-08:00",
+        "suite": "5f6750cf",
+        "hours_est": 1.6666666666666667,
+        "usd_est": null,
+        "candidate": 69.87,
+        "preview": 73.66,
+        "hub": 73.17,
+        "delta_vs_hub": 0.49,
+        "folded": true,
+        "why": "passes",
+        "fa": 0,
+        "tiers": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 107,
+          "T4": 136,
+          "T5": 50
+        },
+        "useful_pct": 58.3
       }
     ],
     "hub_progress": [
@@ -23659,17 +23750,35 @@
         "n_T4": 188,
         "delta_first": 3.18,
         "best_so_far": 73.37
+      },
+      {
+        "t": "2026-12-09T14:35:34.158215-08:00",
+        "run_id": "daytona-lineage-t98u-g215",
+        "hub_sha": "c83e01f76a7f",
+        "suite": "5f6750cf",
+        "composite": 73.66,
+        "solved": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 107,
+          "T4": 136,
+          "T5": 50
+        },
+        "kind": "FOLDED",
+        "n_T4": 188,
+        "delta_first": 3.67,
+        "best_so_far": 73.66
       }
     ],
     "waste": {
       "overall": {
-        "useful_compute_pct": 5.1,
-        "runs": 451,
+        "useful_compute_pct": 5.3,
+        "runs": 452,
         "wasted_runs": 387,
-        "pct_runs": 85.8,
-        "hours": 373.13,
+        "pct_runs": 85.6,
+        "hours": 374.8,
         "wasted_hours": 352.85,
-        "pct_hours": 94.6,
+        "pct_hours": 94.1,
         "usd": 8.64,
         "wasted_usd": 8.08,
         "pct_usd": 93.5
@@ -23712,13 +23821,13 @@
           "pct_usd": null
         },
         "daytona": {
-          "useful_compute_pct": 0.7,
-          "runs": 120,
+          "useful_compute_pct": 1.1,
+          "runs": 121,
           "wasted_runs": 119,
-          "pct_runs": 99.2,
-          "hours": 200.0,
+          "pct_runs": 98.3,
+          "hours": 201.67,
           "wasted_hours": 198.33,
-          "pct_hours": 99.2,
+          "pct_hours": 98.3,
           "usd": 0,
           "wasted_usd": 0,
           "pct_usd": null
@@ -26881,6 +26990,13 @@
           "pct_runs_rolling10": 10.0,
           "pct_runs_cum": 85.8,
           "useful_compute_pct_rolling10": 85.6
+        },
+        {
+          "t": "2026-12-09T14:35:34.158215-08:00",
+          "run_id": "daytona-lineage-t98u-g215",
+          "pct_runs_rolling10": 10.0,
+          "pct_runs_cum": 85.6,
+          "useful_compute_pct_rolling10": 74.7
         }
       ]
     },
@@ -27259,9 +27375,9 @@
   },
   "hub_github": {
     "label": "EXPERIMENTAL / not FNR-000 \u2014 source of truth (t116u)",
-    "tag": "hub-01db4673",
-    "sha256": "01db46731f0338a561613bad9eb88fd7143354494057621579ed568d3be470b1",
-    "release_url": "https://github.com/tsrnc2/multi-cloud-train/releases/tag/hub-01db4673",
+    "tag": "hub-c83e01f7",
+    "sha256": "c83e01f76a7f1448d7517d3aa12224b4c33239ec866f727e93218dd2816d9b72",
+    "release_url": "https://github.com/tsrnc2/multi-cloud-train/releases/tag/hub-c83e01f7",
     "repo_private": true
   }
 }
