@@ -12,7 +12,7 @@
     "client_poll_seconds": 60,
     "banner": "This page\u2019s timer only re-fetches the last published snapshot. It does not stream live training from AWS/Linode."
   },
-  "last_updated_pt": "2026-12-09 07:51:19 PST (America/Los_Angeles)",
+  "last_updated_pt": "2026-12-09 07:59:02 PST (America/Los_Angeles)",
   "source_repo": "tsrnc2/multi-cloud-train",
   "status_repo": "tsrnc2/fnr-status",
   "one_lane": {
@@ -24,14 +24,14 @@
     "runtime_flag": "lanes/lineage-hub/ONE_LANE_POLICY.json"
   },
   "hub": {
-    "recommended_sha256": "346cd26855741db20f4d224da48c96072f76f828fa344b8f4ac01d956488c069",
-    "recommended_sha256_short": "346cd2685574\u2026",
-    "last_publish_run_id": "v14_full_lrp_skills_roles_cont_20261208-234008",
-    "last_publish_pt": "2026-12-09 07:48:10 PST",
+    "recommended_sha256": "65bb95cd72262ad721d69bdd8c86456a1f795383965090f86c931a527fa0fb21",
+    "recommended_sha256_short": "65bb95cd7226\u2026",
+    "last_publish_run_id": "v14_full_lrp_skills_roles_cont_20261209-011424",
+    "last_publish_pt": "2026-12-09 07:55:43 PST",
     "w_old": 0.65,
     "w_new": 0.35,
-    "observed_at_pt": "2026-12-09 07:48:10 PST",
-    "observation_age_seconds": 188,
+    "observed_at_pt": "2026-12-09 07:55:43 PST",
+    "observation_age_seconds": 198,
     "observation_age_human": "3m",
     "label": "EXPERIMENTAL / not FNR-000"
   },
@@ -64,7 +64,7 @@
       "monitor": "armed",
       "source": "t90u_continue_until_credits",
       "observed_at_pt": "2026-10-28 20:00 PDT",
-      "observation_age_seconds": 3585079,
+      "observation_age_seconds": 3585542,
       "observation_age_human": "41d 11h",
       "label": "EXPERIMENTAL / not FNR-000"
     },
@@ -132,15 +132,15 @@
     "observed_at_pt": "2026-10-28 20:00 PDT",
     "note": "Point-in-time from last REGISTRY / Continue tip; published snapshot \u2260 sole live host health proof",
     "label": "EXPERIMENTAL / not FNR-000",
-    "observation_age_seconds": 3585079,
+    "observation_age_seconds": 3585542,
     "observation_age_human": "41d 11h"
   },
   "observation_ages": {
-    "snapshot_built_at_pt": "2026-12-09 07:51:19 PST (America/Los_Angeles)",
+    "snapshot_built_at_pt": "2026-12-09 07:59:02 PST (America/Los_Angeles)",
     "hub_publish": {
-      "observed_at_pt": "2026-12-09 07:48:10 PST",
+      "observed_at_pt": "2026-12-09 07:55:43 PST",
       "age_human": "3m",
-      "age_seconds": 188
+      "age_seconds": 198
     },
     "latest_letter_metrics": {
       "letter": null,
@@ -152,12 +152,12 @@
       "letter": "X21",
       "observed_at_pt": "2026-10-28 20:00 PDT",
       "age_human": "41d 11h",
-      "age_seconds": 3585079
+      "age_seconds": 3585542
     },
     "linode": {
       "observed_at_pt": "2026-10-28 20:00 PDT",
       "age_human": "41d 11h",
-      "age_seconds": 3585079
+      "age_seconds": 3585542
     },
     "note": "Ages are relative to snapshot_built_at_pt. Page auto-refresh only re-fetches this published JSON; it does not probe EC2/Linode live."
   },
@@ -279,20 +279,6 @@
       "T4": 0.4
     },
     "trend": [
-      {
-        "t": "2026-11-02T00:56:08.750236",
-        "run_id": "e2b-lineage-t98u-g38",
-        "hub_sha": "b8c355060f2e\u2026",
-        "composite": 70.78,
-        "tiers": {
-          "T1": 60,
-          "T2": 60,
-          "T3": 101,
-          "T4": 127,
-          "T5": 49
-        },
-        "fa": 0
-      },
       {
         "t": "2026-11-02T01:08:30.794782",
         "run_id": "aws-next-1793610103",
@@ -694,6 +680,20 @@
           "T1": 60,
           "T2": 60,
           "T3": 104,
+          "T4": 132,
+          "T5": 49
+        },
+        "fa": 0
+      },
+      {
+        "t": "2026-12-09T07:57:11.029096",
+        "run_id": "v14_full_lrp_skills_roles_cont_20261209-011424",
+        "hub_sha": "65bb95cd7226\u2026",
+        "composite": 71.76,
+        "tiers": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 102,
           "T4": 132,
           "T5": 49
         },
@@ -10124,6 +10124,89 @@
         },
         "fa": 0,
         "hub_sha": "346cd2685574"
+      },
+      {
+        "t": "2026-12-09T07:53:32.326757-08:00",
+        "run_id": "v14_full_lrp_skills_roles_cont_20261209-002616",
+        "decision": "REJECTED",
+        "composite": 71.01,
+        "solved": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 97,
+          "T4": 133,
+          "T5": 49
+        },
+        "fa": 0,
+        "hub_sha": "346cd2685574"
+      },
+      {
+        "domains": {
+          "logic.propositional": {
+            "solved": 64,
+            "n": 64,
+            "by_level": {
+              "easy": 16,
+              "medium": 16,
+              "hard": 16,
+              "very_hard": 16
+            }
+          },
+          "logic.first_order": {
+            "solved": 0,
+            "n": 64,
+            "by_level": {
+              "easy": 0,
+              "medium": 0,
+              "hard": 0,
+              "very_hard": 0
+            }
+          },
+          "math.arithmetic": {
+            "solved": 4,
+            "n": 48,
+            "by_level": {
+              "easy": 0,
+              "medium": 1,
+              "hard": 2,
+              "very_hard": 1
+            }
+          },
+          "math.induction": {
+            "solved": 17,
+            "n": 49,
+            "by_level": {
+              "easy": 6,
+              "medium": 11,
+              "hard": 0,
+              "very_hard": 0
+            }
+          },
+          "cs.lists": {
+            "solved": 4,
+            "n": 64,
+            "by_level": {
+              "easy": 4,
+              "medium": 0,
+              "hard": 0,
+              "very_hard": 0
+            }
+          }
+        },
+        "domain_mean": 29.85,
+        "t": "2026-12-09T07:55:42.374643-08:00",
+        "run_id": "v14_full_lrp_skills_roles_cont_20261209-011424",
+        "decision": "FOLDED",
+        "composite": 71.76,
+        "solved": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 102,
+          "T4": 132,
+          "T5": 49
+        },
+        "fa": 0,
+        "hub_sha": "65bb95cd7226"
       }
     ]
   },
@@ -19917,6 +20000,52 @@
           "T5": 49
         },
         "useful_pct": 100.0
+      },
+      {
+        "provider": "waypoint",
+        "run_id": "v14_full_lrp_skills_roles_cont_20261209-002616",
+        "t": "2026-12-09T07:53:32.326757-08:00",
+        "suite": "5f6750cf",
+        "hours_est": null,
+        "usd_est": null,
+        "candidate": 71.56,
+        "preview": 71.01,
+        "hub": 72.12,
+        "delta_vs_hub": -1.11,
+        "folded": false,
+        "why": "preview T3 97 < floor 100",
+        "fa": 0,
+        "tiers": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 97,
+          "T4": 133,
+          "T5": 49
+        },
+        "useful_pct": 0.0
+      },
+      {
+        "provider": "waypoint",
+        "run_id": "v14_full_lrp_skills_roles_cont_20261209-011424",
+        "t": "2026-12-09T07:55:42.374643-08:00",
+        "suite": "5f6750cf",
+        "hours_est": null,
+        "usd_est": null,
+        "candidate": 73.19,
+        "preview": 71.76,
+        "hub": 72.12,
+        "delta_vs_hub": -0.36,
+        "folded": true,
+        "why": "passes",
+        "fa": 0,
+        "tiers": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 102,
+          "T4": 132,
+          "T5": 49
+        },
+        "useful_pct": 100.0
       }
     ],
     "hub_progress": [
@@ -21110,14 +21239,32 @@
         "n_T4": 188,
         "delta_first": 2.13,
         "best_so_far": 73.17
+      },
+      {
+        "t": "2026-12-09T07:55:42.374643-08:00",
+        "run_id": "v14_full_lrp_skills_roles_cont_20261209-011424",
+        "hub_sha": "65bb95cd7226",
+        "suite": "5f6750cf",
+        "composite": 71.76,
+        "solved": {
+          "T1": 60,
+          "T2": 60,
+          "T3": 102,
+          "T4": 132,
+          "T5": 49
+        },
+        "kind": "FOLDED",
+        "n_T4": 188,
+        "delta_first": 1.77,
+        "best_so_far": 73.17
       }
     ],
     "waste": {
       "overall": {
         "useful_compute_pct": 4.6,
-        "runs": 421,
-        "wasted_runs": 376,
-        "pct_runs": 89.3,
+        "runs": 423,
+        "wasted_runs": 377,
+        "pct_runs": 89.1,
         "hours": 368.1,
         "wasted_hours": 350.33,
         "pct_hours": 95.2,
@@ -21151,10 +21298,10 @@
           "pct_usd": 94.3
         },
         "waypoint": {
-          "useful_compute_pct": 26.7,
-          "runs": 75,
-          "wasted_runs": 55,
-          "pct_runs": 73.3,
+          "useful_compute_pct": 27.3,
+          "runs": 77,
+          "wasted_runs": 56,
+          "pct_runs": 72.7,
           "hours": 0,
           "wasted_hours": 0,
           "pct_hours": null,
@@ -24122,6 +24269,20 @@
           "pct_runs_rolling10": 80.0,
           "pct_runs_cum": 89.3,
           "useful_compute_pct_rolling10": 0.0
+        },
+        {
+          "t": "2026-12-09T07:53:32.326757-08:00",
+          "run_id": "v14_full_lrp_skills_roles_cont_20261209-002616",
+          "pct_runs_rolling10": 80.0,
+          "pct_runs_cum": 89.3,
+          "useful_compute_pct_rolling10": 0.0
+        },
+        {
+          "t": "2026-12-09T07:55:42.374643-08:00",
+          "run_id": "v14_full_lrp_skills_roles_cont_20261209-011424",
+          "pct_runs_rolling10": 70.0,
+          "pct_runs_cum": 89.1,
+          "useful_compute_pct_rolling10": 0.0
         }
       ]
     },
@@ -24500,9 +24661,9 @@
   },
   "hub_github": {
     "label": "EXPERIMENTAL / not FNR-000 \u2014 source of truth (t116u)",
-    "tag": "hub-346cd268",
-    "sha256": "346cd26855741db20f4d224da48c96072f76f828fa344b8f4ac01d956488c069",
-    "release_url": "https://github.com/tsrnc2/multi-cloud-train/releases/tag/hub-346cd268",
+    "tag": "hub-65bb95cd",
+    "sha256": "65bb95cd72262ad721d69bdd8c86456a1f795383965090f86c931a527fa0fb21",
+    "release_url": "https://github.com/tsrnc2/multi-cloud-train/releases/tag/hub-65bb95cd",
     "repo_private": true
   }
 }
